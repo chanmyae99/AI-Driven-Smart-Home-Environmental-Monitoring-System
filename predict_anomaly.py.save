@@ -1,0 +1,15 @@
+
+
+import time
+import joblib
+import pandas as pd
+from sqlalchemy import create_engine, text
+import traceback
+
+# ==========================
+# CONFIG
+# ==========================
+DB_USER = "weatheradmin"
+DB_PASSWORD = "ChanMyae123"
+DB_HOST = "weatherstation.postgres.database.azure.com"
+
