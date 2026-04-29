@@ -1,0 +1,22 @@
+# Environment variables (VERY IMPORTANT)
+.env
+
+# Python virtual environment
+venv/
+__pycache__/
+
+# Model files
+*.pkl
+
+# Logs
+*.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (optional - keep repo clean)
+*.csv
